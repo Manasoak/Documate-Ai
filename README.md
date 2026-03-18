@@ -1,6 +1,8 @@
-# Agreement Extractor (`agg_ext`)
+# DocuMate AI (`documate`)
 
-A powerful tool designed to extract text from legal agreements (PDFs), process them using a local AI model (**Ollama**), and generate formatted summaries as Word documents and instant WhatsApp notifications.
+A smart PDF processing tool designed to extract text, generate intelligent summaries using a local AI model (**Ollama**), and deliver them instantly via WhatsApp and a formatted Word document.
+
+
 
 ## 🚀 Features
 
@@ -16,6 +18,7 @@ A powerful tool designed to extract text from legal agreements (PDFs), process t
 2. **Ollama**: Install and run Ollama locally from [ollama.com](https://ollama.com/).
    - Pull the model: `ollama pull llama3.2`
 3. **WhatsApp Web**: Ensure your default browser is logged into WhatsApp Web for the automated messaging feature.
+
 
 ## 📦 Installation
 
@@ -54,5 +57,4 @@ The script will process each page, send a message to WhatsApp (if enabled), and 
 - `DOC_TITLE`: Change the title of the generated Word document.
 - `FONT_NAME` / `FONT_SIZE`: Change docx formatting.
 
----
-*Created for automated agreement analysis and rapid insight generation.*
+

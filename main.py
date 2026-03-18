@@ -162,7 +162,7 @@ def write_to_docx(content, output_path):
 
 def main():
     print("\n" + "=" * 55)
-    print("  PDF → Ollama → WhatsApp Pipeline")
+    print("  DocuMate AI Pipeline")
     print("=" * 55)
 
     # Step 1 — Extract text from PDF individually
